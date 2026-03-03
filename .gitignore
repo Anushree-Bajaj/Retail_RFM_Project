@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# CSV outputs (optional)
+*.csv
+
+# System files
+.DS_Store
